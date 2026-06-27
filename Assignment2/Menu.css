@@ -1,0 +1,59 @@
+BODY {
+    font-family: Arial,Helvetica,sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(236, 204, 191);
+}   
+header{
+    background-color: chocolate;
+    color: rgb(238, 238, 238);
+    padding: 10px;
+    text-align: center;
+    font-style: italic;
+}
+nav {
+    background-color: rgb(214, 130, 69);
+    
+    padding: 10px;
+    text-align: center; 
+}
+nav a {
+    color: white;
+    text-decoration: none;
+}
+#menu {
+    
+    display: grid;
+    grid-template-columns: repeat(3, minmax(200px, 1fr));
+}
+h2 {
+    color: chocolate;
+    text-align: center;
+}
+h3 {
+    color: rgb(158, 72, 14);
+    text-align: center;
+}
+strong {
+    color: chocolate;
+}
+article img {
+   
+    border-radius: 20px;
+   width: 80%;
+}
+article {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #fff;
+    text-align: center;
+    
+}
+footer {
+    background-color: chocolate;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
